@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1a"/>
+      <stop offset="1" stop-color="#120a2c"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#334155" stroke-opacity="0.35" stroke-width="0.6"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1000" height="580" rx="18"/></clipPath>
+    <!-- slab geometry (isometric, centered on origin) -->
+    <polygon id="top" points="0,-60 180,0 0,60 -180,0"/>
+    <polygon id="left" points="-180,0 0,60 0,82 -180,22"/>
+    <polygon id="right" points="0,60 180,0 180,22 0,82"/>
+    <polygon id="inner" points="0,-33 99,0 0,33 -99,0"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="580" fill="url(#bg)"/>
+    <rect width="1000" height="580" fill="url(#grid)"/>
+    <ellipse cx="280" cy="330" rx="230" ry="180" fill="#7c3aed" opacity="0.22" filter="url(#blur)"/>
+
+    <g font-family="'Fira Code', 'JetBrains Mono', Consolas, monospace">
+      <text x="36" y="44" font-size="13" letter-spacing="3" fill="#64748b">SYSTEM ARCHITECTURE <tspan fill="#22d3ee">//</tspan> full-stack.layers</text>
+      <circle cx="958" cy="40" r="4" fill="#22c55e"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+      <text x="944" y="44" font-size="11" letter-spacing="2" fill="#64748b" text-anchor="end">ALL LAYERS ONLINE</text>
+    </g>
+
+    <!-- L1 DATA -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="280 480;280 486;280 480" dur="4s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <use href="#left" fill="#0b1020"/><use href="#left" fill="#f59e0b" fill-opacity="0.55" stroke="#fcd34d" stroke-opacity="0.6"/>
+      <use href="#right" fill="#0b1020"/><use href="#right" fill="#f59e0b" fill-opacity="0.32" stroke="#fcd34d" stroke-opacity="0.6"/>
+      <use href="#top" fill="#0b1020"/><use href="#top" fill="#f59e0b" fill-opacity="0.2" stroke="#fcd34d" stroke-width="1.4"/>
+      <use href="#inner" fill="none" stroke="#fcd34d" stroke-opacity="0.7" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="0;-24" dur="1.5s" repeatCount="indefinite"/></use>
+      <circle r="4" fill="#fcd34d" filter="url(#glow)"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle>
+      <text transform="matrix(1,0.3333,0,1,0,0)" x="-166" y="76" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">L1 · DATA</text>
+      <g transform="matrix(1,-0.3333,0,1,0,0)" fill="#fcd34d"><circle cx="146" cy="71" r="2"/><circle cx="156" cy="71" r="2" opacity="0.5"><animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></circle><circle cx="166" cy="71" r="2"/></g>
+      <line x1="185" y1="0" x2="240" y2="0" stroke="#fcd34d" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+      <circle cx="244" cy="0" r="3" fill="#fcd34d"/>
+      <text x="258" y="-6" font-family="'Fira Code', Consolas, monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#fcd34d">DATA</text>
+      <text x="258" y="17" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">MySQL · MongoDB · Firebase</text>
+    </g>
+
+    <!-- L2 BACKEND -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="280 392;280 398;280 392" dur="4s" begin="-0.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <use href="#left" fill="#0b1020"/><use href="#left" fill="#10b981" fill-opacity="0.55" stroke="#6ee7b7" stroke-opacity="0.6"/>
+      <use href="#right" fill="#0b1020"/><use href="#right" fill="#10b981" fill-opacity="0.32" stroke="#6ee7b7" stroke-opacity="0.6"/>
+      <use href="#top" fill="#0b1020"/><use href="#top" fill="#10b981" fill-opacity="0.2" stroke="#6ee7b7" stroke-width="1.4"/>
+      <use href="#inner" fill="none" stroke="#6ee7b7" stroke-opacity="0.7" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="0;-24" dur="1.5s" repeatCount="indefinite"/></use>
+      <circle r="4" fill="#6ee7b7" filter="url(#glow)"><animate attributeName="r" values="3;6;3" dur="2s" begin="-0.4s" repeatCount="indefinite"/></circle>
+      <text transform="matrix(1,0.3333,0,1,0,0)" x="-166" y="76" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">L2 · BACKEND</text>
+      <g transform="matrix(1,-0.3333,0,1,0,0)" fill="#6ee7b7"><circle cx="146" cy="71" r="2"/><circle cx="156" cy="71" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle><circle cx="166" cy="71" r="2"/></g>
+      <line x1="185" y1="0" x2="240" y2="0" stroke="#6ee7b7" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+      <circle cx="244" cy="0" r="3" fill="#6ee7b7"/>
+      <text x="258" y="-6" font-family="'Fira Code', Consolas, monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#6ee7b7">BACKEND</text>
+      <text x="258" y="17" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">Node.js · NestJS · Express · Spring Boot · .NET · PHP</text>
+    </g>
+
+    <!-- L3 MOBILE -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="280 304;280 310;280 304" dur="4s" begin="-1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <use href="#left" fill="#0b1020"/><use href="#left" fill="#0ea5e9" fill-opacity="0.55" stroke="#7dd3fc" stroke-opacity="0.6"/>
+      <use href="#right" fill="#0b1020"/><use href="#right" fill="#0ea5e9" fill-opacity="0.32" stroke="#7dd3fc" stroke-opacity="0.6"/>
+      <use href="#top" fill="#0b1020"/><use href="#top" fill="#0ea5e9" fill-opacity="0.2" stroke="#7dd3fc" stroke-width="1.4"/>
+      <use href="#inner" fill="none" stroke="#7dd3fc" stroke-opacity="0.7" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="0;-24" dur="1.5s" repeatCount="indefinite"/></use>
+      <circle r="4" fill="#7dd3fc" filter="url(#glow)"><animate attributeName="r" values="3;6;3" dur="2s" begin="-0.8s" repeatCount="indefinite"/></circle>
+      <text transform="matrix(1,0.3333,0,1,0,0)" x="-166" y="76" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">L3 · MOBILE</text>
+      <g transform="matrix(1,-0.3333,0,1,0,0)" fill="#7dd3fc"><circle cx="146" cy="71" r="2"/><circle cx="156" cy="71" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="0.9s" repeatCount="indefinite"/></circle><circle cx="166" cy="71" r="2"/></g>
+      <line x1="185" y1="0" x2="240" y2="0" stroke="#7dd3fc" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+      <circle cx="244" cy="0" r="3" fill="#7dd3fc"/>
+      <text x="258" y="-6" font-family="'Fira Code', Consolas, monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#7dd3fc">MOBILE</text>
+      <text x="258" y="17" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">Flutter · Swift · React Native</text>
+    </g>
+
+    <!-- L4 FRONTEND -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="280 216;280 222;280 216" dur="4s" begin="-2.4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <use href="#left" fill="#0b1020"/><use href="#left" fill="#8b5cf6" fill-opacity="0.55" stroke="#c4b5fd" stroke-opacity="0.6"/>
+      <use href="#right" fill="#0b1020"/><use href="#right" fill="#8b5cf6" fill-opacity="0.32" stroke="#c4b5fd" stroke-opacity="0.6"/>
+      <use href="#top" fill="#0b1020"/><use href="#top" fill="#8b5cf6" fill-opacity="0.2" stroke="#c4b5fd" stroke-width="1.4"/>
+      <use href="#inner" fill="none" stroke="#c4b5fd" stroke-opacity="0.7" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="0;-24" dur="1.5s" repeatCount="indefinite"/></use>
+      <circle r="4" fill="#c4b5fd" filter="url(#glow)"><animate attributeName="r" values="3;6;3" dur="2s" begin="-1.2s" repeatCount="indefinite"/></circle>
+      <text transform="matrix(1,0.3333,0,1,0,0)" x="-166" y="76" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">L4 · FRONTEND</text>
+      <g transform="matrix(1,-0.3333,0,1,0,0)" fill="#c4b5fd"><circle cx="146" cy="71" r="2"/><circle cx="156" cy="71" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="1.3s" repeatCount="indefinite"/></circle><circle cx="166" cy="71" r="2"/></g>
+      <line x1="185" y1="0" x2="240" y2="0" stroke="#c4b5fd" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+      <circle cx="244" cy="0" r="3" fill="#c4b5fd"/>
+      <text x="258" y="-6" font-family="'Fira Code', Consolas, monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#c4b5fd">FRONTEND</text>
+      <text x="258" y="17" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">React · Next.js · Angular · TypeScript · Tailwind</text>
+    </g>
+
+    <!-- L5 AI & AUTOMATION -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="280 128;280 134;280 128" dur="4s" begin="-3.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <use href="#left" fill="#0b1020"/><use href="#left" fill="#ec4899" fill-opacity="0.55" stroke="#f9a8d4" stroke-opacity="0.6"/>
+      <use href="#right" fill="#0b1020"/><use href="#right" fill="#ec4899" fill-opacity="0.32" stroke="#f9a8d4" stroke-opacity="0.6"/>
+      <use href="#top" fill="#0b1020"/><use href="#top" fill="#ec4899" fill-opacity="0.2" stroke="#f9a8d4" stroke-width="1.4"/>
+      <use href="#inner" fill="none" stroke="#f9a8d4" stroke-opacity="0.7" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="0;-24" dur="1.5s" repeatCount="indefinite"/></use>
+      <circle r="4" fill="#f9a8d4" filter="url(#glow)"><animate attributeName="r" values="3;6;3" dur="2s" begin="-1.6s" repeatCount="indefinite"/></circle>
+      <text transform="matrix(1,0.3333,0,1,0,0)" x="-166" y="76" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">L5 · AI</text>
+      <g transform="matrix(1,-0.3333,0,1,0,0)" fill="#f9a8d4"><circle cx="146" cy="71" r="2"/><circle cx="156" cy="71" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite"/></circle><circle cx="166" cy="71" r="2"/></g>
+      <line x1="185" y1="0" x2="240" y2="0" stroke="#f9a8d4" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+      <circle cx="244" cy="0" r="3" fill="#f9a8d4"/>
+      <text x="258" y="-6" font-family="'Fira Code', Consolas, monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#f9a8d4">AI &amp; AUTOMATION</text>
+      <text x="258" y="17" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">AI agents · Call assistants · Data analyzers · Python</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="579" rx="18" fill="none" stroke="#7c3aed" stroke-opacity="0.45"/>
+</svg>
